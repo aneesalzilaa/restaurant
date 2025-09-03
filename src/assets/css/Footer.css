@@ -1,0 +1,256 @@
+/* تصميم الفوتر */
+.footer {
+  background-image: url('../img/Group 7.png');
+  background-size: cover;       /* تغطي كامل الفوتر */
+  background-position: center;  /* توضع في المنتصف */
+  background-repeat: no-repeat; /* تمنع التكرار */
+  
+  color: #000000;
+  padding: 40px 20px 20px;
+  font-family: 'Arial', sans-serif;
+  width: 100%;
+  margin: 0 auto;
+  min-height: 364.95px;
+  box-sizing: border-box;
+  position: relative;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* القسم العلوي */
+.footer-top {
+  display: flex;
+  gap: 60px;
+  margin-bottom: 30px;
+  flex: 1;
+}
+
+.brand-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  background-color: rgba(243, 39, 76, 0.8); 
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.footer-logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #ffffff;
+  margin: 4px;
+  padding: 0;
+}
+
+.opening-hours p {
+  margin: 5px 0;
+  font-size: 14px;
+  color: #ffffff;
+  line-height: 1.4;
+}
+
+.tripadvisor-rating {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.tripadvisor-icon {
+  font-size: 18px;
+  color: #34e0a1;
+}
+
+.tripadvisor-rating span {
+  font-size: 14px;
+  color: #ffffff;
+}
+
+/* أعمدة الفوتر */
+.footer-sections {
+  flex: 2;
+  display: flex;
+  gap: 60px;
+}
+
+.footer-column {
+  flex: 1;
+}
+
+.footer-column h3 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #000000;
+  position: relative;
+  padding-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.footer-column h3::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 50px;
+  height: 4px; 
+  background-color: #FFD40D; /* الخط الأصفر */
+  border-radius: 2px;
+}
+
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 8px;
+}
+
+.footer-column ul li a {
+  color: #000000;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+  color: #FFD40D;
+}
+
+.footer-column p {
+  color: #000000;
+  font-size: 14px;
+  margin-bottom: 15px;
+  line-height: 1.4;
+}
+
+.newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.newsletter-form input {
+  padding: 8px 12px;
+  border: 1px solid #000000;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #000000;
+  font-size: 14px;
+}
+
+.newsletter-form input::placeholder {
+  color: #000000;
+}
+
+.newsletter-form button {
+  padding: 8px 16px;
+  background-color: #F3274C;
+  color: #ffffff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  align-self: flex-start;
+}
+
+/* الخط الفاصل */
+.footer-divider-full {
+  height: 5px;
+  background-color: #FFD40D;
+  width: 100%;
+  margin: 15px 0;
+}
+
+/* القسم السفلي */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 15px;
+}
+
+.copyright p {
+  color: #000000;
+  font-size: 14px;
+  margin: 0;
+}
+
+.social-links {
+  display: flex;
+  gap: 20px;
+}
+
+.social-links span {
+  color: #000000;
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.social-links span:hover {
+  color: #FFD40D;
+}
+
+/* وسائط متجاوبة */
+@media (max-width: 992px) {
+  .footer-top {
+    flex-direction: column;
+    gap: 30px;
+  }
+  
+  .footer-sections {
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  
+  .footer-column {
+    flex: 1 1 200px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-bottom {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  
+  .social-links {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 30px 15px 15px;
+  }
+  
+  .footer-sections {
+    flex-direction: column;
+    gap: 25px;
+  }
+  
+  .footer-column {
+    flex: 1 1 100%;
+  }
+  
+  .newsletter-form {
+    flex-direction: column;
+  }
+  
+  .newsletter-form button {
+    align-self: stretch;
+  }
+}

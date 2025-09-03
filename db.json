@@ -1,0 +1,406 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Anes Waseem",
+      "email": "anees@gmail.com",
+      "password": "as454545"
+    },
+    {
+      "id": "cca5",
+      "email": "as454545@gmail.com",
+      "password": "as454545"
+    },
+    {
+      "id": "c20e",
+      "email": "hh1234@gmail.com",
+      "password": "as454545"
+    },
+    {
+      "id": "bc35",
+      "email": "gg1234@gmail.com",
+      "password": "as454545"
+    },
+    {
+      "id": "eace",
+      "email": "rr123@gmail.com",
+      "password": "as454545"
+    },
+    {
+      "id": "edc8",
+      "email": "ff123@gmail.com",
+      "password": "as454545"
+    },
+    {
+      "id": "1c0a",
+      "email": "KK1234@gmail.com",
+      "password": "as454545"
+    }
+  ],
+  "categories": [
+    {
+      "id": "1",
+      "name": "Pizza"
+    },
+    {
+      "id": "2",
+      "name": "Burgers"
+    },
+    {
+      "id": "3",
+      "name": "Drinks"
+    },
+    {
+      "id": "4",
+      "name": "Desserts"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Margherita Pizza",
+      "categoryId": 1,
+      "price": 7.5,
+      "img": "/assets/img/159.png"
+    },
+    {
+      "id": "2",
+      "name": "Cheeseburger",
+      "categoryId": 2,
+      "price": 5,
+      "img": "/assets/img/159.png"
+    },
+    {
+      "id": "3",
+      "name": "Pepsi",
+      "categoryId": 3,
+      "price": 1.5,
+      "img": "/assets/img/159.png"
+    }
+  ],
+  "addons": [
+    {
+      "id": "1",
+      "name": "Extra Cheese",
+      "price": 1,
+      "img": "/assets/img/600074.png"
+    },
+    {
+      "id": "2",
+      "name": "Spicy Sauce",
+      "price": 0.5,
+      "img": "/assets/img/810042.png"
+    },
+    {
+      "id": "3",
+      "name": "Large Fries",
+      "price": 2,
+      "img": "/assets/img/600074.png"
+    }
+  ],
+  "orders": [
+    {
+      "id": "2b9b",
+      "user": {
+        "email": "fff@gmail.com",
+        "password": "as45445"
+      },
+      "location": {
+        "lat": 29.371314988874715,
+        "lng": 47.94042204972357
+      },
+      "items": [
+        {
+          "id": "3",
+          "name": "Pepsi",
+          "price": 1.5,
+          "quantity": 1,
+          "addons": []
+        },
+        {
+          "id": "2",
+          "name": "Cheeseburger",
+          "price": 5,
+          "quantity": 1,
+          "addons": []
+        },
+        {
+          "id": "1",
+          "name": "Margherita Pizza",
+          "price": 7.5,
+          "quantity": 1,
+          "addons": []
+        }
+      ],
+      "totalPrice": 17.5,
+      "status": "confirmed",
+      "createdAt": "2025-09-02T21:57:30.138Z"
+    },
+    {
+      "id": "626d",
+      "user": {
+        "email": "as@gmail.com",
+        "password": "as454545"
+      },
+      "location": {
+        "lat": 29.386273482915957,
+        "lng": 48.02247618790717
+      },
+      "items": [
+        {
+          "id": "3",
+          "name": "Pepsi",
+          "price": 1.5,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Cheeseburger",
+          "price": 5,
+          "quantity": 1
+        },
+        {
+          "id": "1",
+          "name": "Margherita Pizza",
+          "price": 7.5,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 17.5,
+      "status": "confirmed",
+      "createdAt": "2025-09-02T22:01:30.987Z"
+    },
+    {
+      "id": "d28d",
+      "orderId": "626d",
+      "itemId": "3",
+      "name": "Large Fries",
+      "price": 2,
+      "quantity": 1,
+      "createdAt": "2025-09-02T22:01:30.999Z"
+    },
+    {
+      "id": "3be4",
+      "orderId": "626d",
+      "itemId": "2",
+      "name": "Spicy Sauce",
+      "price": 0.5,
+      "quantity": 1,
+      "createdAt": "2025-09-02T22:01:31.009Z"
+    },
+    {
+      "id": "559f",
+      "orderId": "626d",
+      "itemId": "1",
+      "name": "Extra Cheese",
+      "price": 1,
+      "quantity": 1,
+      "createdAt": "2025-09-02T22:01:31.015Z"
+    },
+    {
+      "id": "dcdf",
+      "user": {
+        "email": "hamed@gmail.com",
+        "password": "as454545"
+      },
+      "location": {
+        "lat": 29.383775567798544,
+        "lng": 47.94907378731296
+      },
+      "items": [
+        {
+          "id": "3",
+          "name": "Pepsi",
+          "price": 1.5,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Cheeseburger",
+          "price": 5,
+          "quantity": 1
+        },
+        {
+          "id": "1",
+          "name": "Margherita Pizza",
+          "price": 7.5,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 14,
+      "status": "confirmed",
+      "createdAt": "2025-09-02T22:05:03.696Z"
+    },
+    {
+      "id": "04ab",
+      "user": {
+        "email": "hamed@gmail.com",
+        "password": "as454545"
+      },
+      "location": {
+        "lat": 29.383775567798544,
+        "lng": 47.94907378731296
+      },
+      "items": [
+        {
+          "id": "3",
+          "name": "Pepsi",
+          "price": 1.5,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Cheeseburger",
+          "price": 5,
+          "quantity": 1
+        },
+        {
+          "id": "1",
+          "name": "Margherita Pizza",
+          "price": 7.5,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 14,
+      "status": "confirmed",
+      "createdAt": "2025-09-02T22:05:06.816Z"
+    },
+    {
+      "id": "ba4d",
+      "user": {
+        "email": "hamed@gmail.com",
+        "password": "as454545"
+      },
+      "location": {
+        "lat": 29.383775567798544,
+        "lng": 47.94907378731296
+      },
+      "items": [
+        {
+          "id": "3",
+          "name": "Pepsi",
+          "price": 1.5,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Cheeseburger",
+          "price": 5,
+          "quantity": 1
+        },
+        {
+          "id": "1",
+          "name": "Margherita Pizza",
+          "price": 7.5,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 14,
+      "status": "confirmed",
+      "createdAt": "2025-09-02T22:05:13.581Z"
+    },
+    {
+      "id": "e900",
+      "user": {
+        "email": "asdsa@gmail.com",
+        "password": "as54454"
+      },
+      "location": {
+        "lat": 29.37400768005429,
+        "lng": 47.938018790446236
+      },
+      "items": [
+        {
+          "id": "3",
+          "name": "Pepsi",
+          "price": 1.5,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Cheeseburger",
+          "price": 5,
+          "quantity": 1
+        },
+        {
+          "id": "1",
+          "name": "Margherita Pizza",
+          "price": 7.5,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 14,
+      "status": "confirmed",
+      "createdAt": "2025-09-02T22:05:32.195Z"
+    },
+    {
+      "id": "8769",
+      "user": {
+        "email": "as45@gmail.com",
+        "password": "as454545"
+      },
+      "location": {
+        "lat": 29.39768533537566,
+        "lng": 47.95559691963718
+      },
+      "items": [
+        {
+          "id": "3",
+          "name": "Pepsi",
+          "price": 1.5,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Cheeseburger",
+          "price": 5,
+          "quantity": 1
+        },
+        {
+          "id": "1",
+          "name": "Margherita Pizza",
+          "price": 7.5,
+          "quantity": 1
+        }
+      ],
+      "totalPrice": 14,
+      "status": "confirmed",
+      "createdAt": "2025-09-02T22:05:57.374Z"
+    },
+    {
+      "id": "a4be",
+      "user": {
+        "email": "mam@gmial.com",
+        "password": "as454545"
+      },
+      "location": {
+        "lat": 29.38058951418019,
+        "lng": 47.95518492814154
+      },
+      "items": [
+        {
+          "id": "1",
+          "name": "Margherita Pizza",
+          "categoryId": 1,
+          "price": 7.5,
+          "quantity": 1
+        },
+        {
+          "id": "3",
+          "name": "Pepsi",
+          "price": 1.5,
+          "quantity": 1
+        },
+        {
+          "id": "2",
+          "name": "Cheeseburger",
+          "price": 5,
+          "quantity": 3
+        }
+      ],
+      "totalPrice": 24,
+      "status": "confirmed",
+      "createdAt": "2025-09-02T22:56:52.160Z"
+    }
+  ]
+}

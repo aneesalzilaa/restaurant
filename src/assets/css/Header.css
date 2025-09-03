@@ -1,0 +1,278 @@
+/* أساسيات التصميم */
+:root {
+  --primary-color: #333;
+  --secondary-color: #666;
+  --accent-color: #ff6b35;
+  --yellow-button: #FFC107;
+  --yellow-button-hover: #E0A800;
+  --background-color: #fff;
+  --text-color: #333;
+  --border-color: #eee;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+.navbar {
+  background-color: var(--background-color);
+  padding: 15px 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* الشعار */
+.logo-img {
+  height: 73px;
+  width: 150px;
+}
+
+/* قائمة التنقل */
+.nav-menu {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  align-items: center;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: var(--primary-color);
+  font-size: 16px;
+  font-weight: 700; /* جعل الخط غليظ */
+  transition: color 0.3s ease; 
+}
+
+.nav-menu a:hover {
+  color: var(--accent-color);
+}
+
+/* القائمة المنسدلة */
+.has-dropdown {
+  position: relative;
+}
+
+.dropdown-arrow {
+  font-size: 10px;
+  margin-left: 5px;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 4px;
+  min-width: 150px;
+  padding: 10px 0;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+  z-index: 1000;
+
+  /* إلغاء النقاط والمسافات الافتراضية */
+  list-style: none;
+  margin: 0;
+}
+
+.has-dropdown:hover .dropdown-menu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.dropdown-menu li {
+  padding: 8px 20px;
+}
+
+.dropdown-menu a {
+  color: var(--secondary-color);
+  font-size: 14px;
+  text-decoration: none; /* يشيل الخط تحت النص */
+  display: block; 
+  margin-bottom: 5px;
+}
+
+.dropdown-menu a:hover {
+  color: var(--accent-color);
+}
+
+
+/* عناصر التحكم */
+.nav-controls {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* الزر الأصفر */
+.yellow-button {
+  background-color: var(--yellow-button);
+  color: #000 !important;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  white-space: nowrap;
+}
+
+.yellow-button:hover {
+  background-color: var(--yellow-button-hover);
+  color: #000;
+}
+
+/* زر اللغة */
+.language-switcher {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  color: var(--secondary-color);
+  font-size: 14px;
+}
+
+.globe-icon {
+  font-size: 16px;
+}
+
+/* أيقونة عربة التسوق */
+.cart-icon {
+  position: relative;
+  font-size: 18px;
+  color: var(--secondary-color);
+  cursor: pointer;
+}
+
+.cart-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: var(--accent-color);
+  color: white;
+  border-radius: 50%;
+  width: 18px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: bold;
+}
+.login-button {
+    margin-right: 15px;
+    padding: 6px 14px;
+    background-color: #fff;
+    color: #333;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.login-button:hover {
+    background-color: #f0c040; /* أصفر عند المرور */
+    color: #000;
+    border-color: #f0c040;
+}
+
+/* زر القائمة (هامبرجر) */
+.hamburger {
+  display: none;
+  font-size: 20px;
+  color: var(--secondary-color);
+  cursor: pointer;
+}
+
+/* وسائط متجاوبة */
+@media (max-width: 992px) {
+  .nav-menu {
+    gap: 20px;
+  }
+  
+  .yellow-button {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-menu {
+    position: fixed;
+    top: 70px;
+    left: -100%;
+    background-color: var(--background-color);
+    width: 100%;
+    height: calc(100vh - 70px);
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding-top: 40px;
+    gap: 30px;
+    transition: left 0.3s ease;
+    z-index: 1000;
+  }
+
+  .nav-menu.active {
+    left: 0;
+  }
+
+  .has-dropdown .dropdown-menu {
+    position: static;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    box-shadow: none;
+    background-color: transparent;
+    text-align: center;
+    margin-top: 10px;
+  }
+
+  .dropdown-menu li {
+    padding: 5px 0;
+  }
+
+  .yellow-button {
+    display: none;
+  }
+
+  .language-switcher span {
+    display: none;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo-img {
+    height: 30px;
+  }
+  
+  .nav-controls {
+    gap: 15px;
+  }
+  
+  .language-switcher {
+    font-size: 12px;
+  }
+  
+  .cart-icon {
+    font-size: 16px;
+  }
+}
